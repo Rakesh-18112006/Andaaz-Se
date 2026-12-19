@@ -1,0 +1,21 @@
+# Python / Backend
+backend/.venv/
+backend/.env
+backend/artifacts/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+# OS & Logs
+.DS_Store
+*.log
+*.wav
+test_videos/*.part
+test_videos/*.ytdl
+test_videos/*.mp4

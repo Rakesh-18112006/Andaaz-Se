@@ -1,0 +1,11 @@
+backend/.venv/
+backend/.env
+frontend/
+.git/
+.pytest_cache/
+**/__pycache__/
+*.pyc
+.DS_Store
+*.log
+test_videos/*.part
+test_videos/*.ytdl
