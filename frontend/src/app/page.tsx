@@ -79,8 +79,9 @@ export default function HomePage() {
       if (!activeRecipe && loadedRecipes.length > 0) {
         await loadRecipe(loadedRecipes[0].recipe_id);
       }
-    } catch {
-      setErrorMsg("Backend not reachable yet at http://localhost:8000.");
+    } catch (err) {
+      const detail = err instanceof Error ? ` (${err.message})` : "";
+      setErrorMsg(`Backend not reachable yet at ${API_BASE}.${detail}`);
     }
   };
 
